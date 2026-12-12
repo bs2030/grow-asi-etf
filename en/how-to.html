@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Replicate — Grow ASI ETF</title>
+  <meta name="description" content="4 steps to replicate the Grow ASI ETF model portfolio on your own brokerage account. Zero fees, no broker referral links.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="./">
+          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Model Portfolio</span></div>
+          <div class="brand-sub">Open model portfolio — not a registered exchange-traded fund (ETF)</div>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" aria-label="Language selector">
+            <a href="../how-to.html" lang="uk" hreflang="uk">UA</a>
+            <span class="active">EN</span>
+          </div>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="formula.html">Formula</a>
+        <a href="compare.html">ETF Comparison</a>
+        <a class="active" href="how-to.html">How to Replicate</a>
+        <a href="changelog.html">Decision Log</a>
+        <a href="performance.html">Performance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>How to Replicate on Your Own Account</h1>
+      <div class="etf-clarification">Grow ASI ETF does not accept funds, does not sell shares, and contains no broker referral links.</div>
+
+      <p class="lead">
+        Because this is an open model portfolio rather than an ETF, you independently evaluate the risk and, if you choose,
+        assemble the positions on your own brokerage account in 4 steps.
+      </p>
+
+      <ol class="step-list">
+        <li class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>Use a regulated broker and check exchange access</h3>
+            <p>
+              The portfolio includes stocks listed in the United States (NASDAQ/NYSE), Taiwan (TWSE), South Korea (KRX), and Japan (TSE).
+              Verify with your broker which of these exchanges you can access directly, what trading and FX conversion fees apply,
+              and where depositary receipts (e.g., TSM in the US for TSMC) are available.
+            </p>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>Set your own capital size and 5-year horizon</h3>
+            <p>
+              The model is designed for a 5-year horizon. Annual volatility in AI equities can exceed 50%, and drawdowns can exceed half of invested capital.
+              Commit only capital you can afford to hold through severe market declines without forced selling.
+            </p>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>Allocate according to the published weights</h3>
+            <p>
+              Use the current weights from the <a href="./">Home page</a> or directly from <a href="../data/portfolio.json" class="code-inline">data/portfolio.json</a>.
+              Note that <strong>Anthropic (3%)</strong> is private and not listed on public exchanges; on a retail brokerage account,
+              that 3% is typically held in cash or proportionally reallocated across the remaining 20 public holdings.
+            </p>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>Review once per quarter</h3>
+            <p>
+              The author recalculates scores and weights quarterly (next scheduled review: <strong>January 4, 2027</strong>)
+              and logs all updates in the <a href="changelog.html">Decision Log</a>.
+              Between reviews, do not sell solely because a share price drops — positions exit only under the <a href="formula.html">Exit Rules</a>.
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <aside class="disclaimer-box" aria-label="Mandatory disclaimer">
+        <div class="disclaimer-title">Mandatory Disclaimer</div>
+        This is not investment advice. The author is not a licensed investment advisor, does not manage client funds, and receives no compensation for this portfolio.
+        Scores and growth potential are model assumptions, not return forecasts. Volatility of such a stock portfolio can exceed 50% per year, and drawdowns can exceed half of invested capital.
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">This is a personal project of the author, not a service of Comptech.</div>
+      <div class="footer-row">
+        <div>Author: Ihor Kravets &middot; Data as of November 21, 2026 &middot; Cookie-free</div>
+        <div class="footer-links">
+          <a href="./">Home</a>
+          <a href="formula.html">Formula</a>
+          <a href="compare.html">ETF Comparison</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+</body>
+</html>

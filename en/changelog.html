@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decision Log — Grow ASI ETF</title>
+  <meta name="description" content="History of formula updates, portfolio recalculations, and next scheduled quarterly review for Grow ASI ETF.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="./">
+          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Model Portfolio</span></div>
+          <div class="brand-sub">Open model portfolio — not a registered exchange-traded fund (ETF)</div>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" aria-label="Language selector">
+            <a href="../changelog.html" lang="uk" hreflang="uk">UA</a>
+            <span class="active">EN</span>
+          </div>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="formula.html">Formula</a>
+        <a href="compare.html">ETF Comparison</a>
+        <a href="how-to.html">How to Replicate</a>
+        <a class="active" href="changelog.html">Decision Log</a>
+        <a href="performance.html">Performance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Decision Log</h1>
+      <div class="etf-clarification">Open model portfolio, not a registered ETF. Every methodology change is logged publicly.</div>
+
+      <p class="lead">
+        Chronology of recalculations and rule updates. Portfolio figures are updated exclusively by the author during quarterly reviews.
+      </p>
+
+      <div class="timeline">
+        <article class="timeline-item upcoming">
+          <div class="timeline-date">2027-01-04 — Scheduled</div>
+          <h3>Next Scheduled Recalculation</h3>
+          <p>Quarterly review of financial statements, formula scores, and exit-rule checks across all 21 holdings. Updates <span class="code-inline">data/portfolio.json</span>.</p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2026-11-21</div>
+          <h3>Open Portfolio Snapshot Published</h3>
+          <p>Published the full 21-position snapshot (20 formula stocks + 1 Anthropic exception) with weights summing to 100%.</p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2026-11-20</div>
+          <h3>Fundamentality Rule Integrated &amp; Open Format</h3>
+          <p>Added the fundamentality (irreplaceability) factor directly into the scoring formula and transitioned to an open model format without personal dollar amounts.</p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2026-11-19</div>
+          <h3>Fundamentality Score Added</h3>
+          <p>Introduced a fundamentality (irreplaceability, 1–10) assessment for every holding in the portfolio.</p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-date">2026-09-30 — Version 48.8</div>
+          <h3>Recalculation After Micron Earnings &amp; Kioxia 3:1 Split</h3>
+          <p>Completed model recalculation incorporating Micron's quarterly earnings report and Kioxia's 3:1 stock split.</p>
+        </article>
+      </div>
+
+      <aside class="disclaimer-box" aria-label="Mandatory disclaimer">
+        <div class="disclaimer-title">Mandatory Disclaimer</div>
+        This is not investment advice. The author is not a licensed investment advisor, does not manage client funds, and receives no compensation for this portfolio.
+        Scores and growth potential are model assumptions, not return forecasts. Volatility of such a stock portfolio can exceed 50% per year, and drawdowns can exceed half of invested capital.
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">This is a personal project of the author, not a service of Comptech.</div>
+      <div class="footer-row">
+        <div>Author: Ihor Kravets &middot; Next review: January 4, 2027 &middot; Cookie-free</div>
+        <div class="footer-links">
+          <a href="./">Home</a>
+          <a href="formula.html">Formula</a>
+          <a href="performance.html">Performance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+</body>
+</html>

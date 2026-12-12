@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grow ASI ETF — Open 21-Stock AI Model Portfolio</title>
+  <meta name="description" content="Open model portfolio of 21 companies earning real revenue from artificial intelligence. Not a registered ETF. 0% fee, 5-year horizon, quarterly review.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="./">
+          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Model Portfolio</span></div>
+          <div class="brand-sub">Open model portfolio — not a registered exchange-traded fund (ETF)</div>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" aria-label="Language selector">
+            <a href="../index.html" lang="uk" hreflang="uk">UA</a>
+            <span class="active">EN</span>
+          </div>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="active" href="./">Home</a>
+        <a href="formula.html">Formula</a>
+        <a href="compare.html">ETF Comparison</a>
+        <a href="how-to.html">How to Replicate</a>
+        <a href="changelog.html">Decision Log</a>
+        <a href="performance.html">Performance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Grow ASI ETF</h1>
+      <div class="etf-clarification">This is an open model portfolio — not a registered exchange-traded fund (ETF) and not a financial product for sale.</div>
+
+      <p class="lead">
+        An open model portfolio of 21 stocks of companies making real money from artificial intelligence.
+        You decide whether to assemble it yourself on your own brokerage account. Author: <strong>Ihor Kravets</strong>, attorney (not a licensed investment advisor).
+      </p>
+
+      <section class="kpi-grid" aria-label="Key portfolio parameters">
+        <div class="kpi-card">
+          <div class="kpi-value"><span data-portfolio-count>21</span> stocks</div>
+          <div class="kpi-label">20 by formula + 1 exception</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">0%</div>
+          <div class="kpi-label">Management fee</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">5 years</div>
+          <div class="kpi-label">Investment horizon</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">Quarterly</div>
+          <div class="kpi-label">Portfolio review</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="holdings-heading">
+        <h2 id="holdings-heading">Portfolio Holdings as of <span data-portfolio-asof>November 21, 2026</span></h2>
+        <div class="table-controls">
+          <div class="table-meta">
+            Data source: <a href="../data/portfolio.json" class="code-inline">data/portfolio.json</a>.
+            Next scheduled recalculation: <strong data-portfolio-next-review>January 4, 2027</strong>.
+          </div>
+          <div class="table-filter">
+            <input id="filter-search" type="search" placeholder="Search company or ticker…" aria-label="Search company">
+            <select id="filter-country" aria-label="Filter by market">
+              <option value="">All markets</option>
+              <option value="US">United States (US)</option>
+              <option value="TW">Taiwan (TW)</option>
+              <option value="KR">South Korea (KR)</option>
+              <option value="JP">Japan (JP)</option>
+              <option value="NL">Netherlands (NL)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table id="portfolio-table" data-source="../data/portfolio.json">
+            <thead>
+              <tr>
+                <th class="num">#</th>
+                <th>Company</th>
+                <th class="num">AI Purity</th>
+                <th class="num">5Y Potential</th>
+                <th class="num">Irreplaceability</th>
+                <th class="num">Score</th>
+                <th class="num">Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="7">Loading portfolio data…</td></tr>
+            </tbody>
+            <tfoot></tfoot>
+          </table>
+        </div>
+        <p class="scroll-hint">Scroll sideways on a narrow screen to view all columns.</p>
+        <p class="muted" style="margin-top: 10px;">
+          Note: <strong>Anthropic</strong> (3%) is an exception outside the formula; the company is not publicly traded, so potential and score are N/A.
+          See <a href="formula.html">Formula</a> and <a href="how-to.html">How to Replicate</a> for details.
+        </p>
+      </section>
+
+      <aside class="disclaimer-box" aria-label="Mandatory disclaimer">
+        <div class="disclaimer-title">Mandatory Disclaimer</div>
+        This is not investment advice. The author is not a licensed investment advisor, does not manage client funds, and receives no compensation for this portfolio.
+        Scores and growth potential are model assumptions, not return forecasts. Volatility of such a stock portfolio can exceed 50% per year, and drawdowns can exceed half of invested capital.
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">This is a personal project of the author, not a service of Comptech.</div>
+      <div class="footer-row">
+        <div>Author: Ihor Kravets &middot; Data as of November 21, 2026 &middot; Cookie-free, no personal data collected</div>
+        <div class="footer-links">
+          <a href="../data/portfolio.json">Holdings JSON</a>
+          <a href="formula.html">Formula</a>
+          <a href="changelog.html">Decision Log</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+</body>
+</html>

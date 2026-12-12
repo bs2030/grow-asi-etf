@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Performance — Grow ASI ETF</title>
+  <meta name="description" content="Status of the Grow ASI ETF model value chart since November 21, 2026 and what licensed market data feeds are missing for legal daily updates.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="./">
+          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Model Portfolio</span></div>
+          <div class="brand-sub">Open model portfolio — not a registered exchange-traded fund (ETF)</div>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" aria-label="Language selector">
+            <a href="../performance.html" lang="uk" hreflang="uk">UA</a>
+            <span class="active">EN</span>
+          </div>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="formula.html">Formula</a>
+        <a href="compare.html">ETF Comparison</a>
+        <a href="how-to.html">How to Replicate</a>
+        <a href="changelog.html">Decision Log</a>
+        <a class="active" href="performance.html">Performance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Portfolio Performance</h1>
+      <div class="etf-clarification">Open model portfolio, not a registered ETF. This section is pending a licensed market data feed.</div>
+
+      <section class="chart-placeholder" aria-label="Model performance chart status">
+        <span class="status-pill">Placeholder &middot; Daily Chart Pending</span>
+        <h2 style="margin-top: 6px;">Model Value Since November 21, 2026 vs. Broad Market Index</h2>
+        <p style="max-width: 640px; margin: 8px auto 0;">
+          Publishing a daily end-of-day (EOD) closing price chart across all 21 holdings requires a legally licensed data feed
+          permitted for public redistribution covering the US, Taiwan, South Korea, and Japan.
+          We deliberately avoid unofficial scraping (such as Yahoo Finance), whose Terms of Service prohibit public redistribution.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>What Is Missing to Activate the Chart</h2>
+        <div class="table-wrap" style="margin-top: 12px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Market / Component</th>
+                <th>Holdings Affected</th>
+                <th>Missing Requirement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Taiwan (TWSE)</strong></td>
+                <td>TSMC, Elite Material, Gold Circuit, AVC, Wistron, Nanya, Wiwynn, Quanta (8 stocks)</td>
+                <td>Server-side ingestion of official TWSE open data (no browser CORS) + daily TWD &rarr; USD FX conversion.</td>
+              </tr>
+              <tr>
+                <td><strong>South Korea (KRX)</strong></td>
+                <td>SK hynix, Samsung (2 stocks)</td>
+                <td>API key from Korea's Public Data Portal (data.go.kr, T+1 lag) or paid KRX feed + KRW &rarr; USD FX conversion.</td>
+              </tr>
+              <tr>
+                <td><strong>Japan (TSE / JPX)</strong></td>
+                <td>Kioxia (1 stock)</td>
+                <td>JPX J-Quants free tier requires personal registration and does not grant public website redistribution rights + JPY &rarr; USD FX conversion.</td>
+              </tr>
+              <tr>
+                <td><strong>US / Netherlands</strong></td>
+                <td>NVIDIA, Alphabet, Broadcom, Micron, ASML, Vertiv, Credo, Meta, AMD (9 stocks)</td>
+                <td>Single licensed EOD data provider with public display rights (e.g., EODHD or Twelve Data commercial/display tier).</td>
+              </tr>
+              <tr>
+                <td><strong>Private Company</strong></td>
+                <td>Anthropic (3%, exception)</td>
+                <td>Not publicly traded; requires an explicit model accounting rule (e.g., holding the 3% slice flat at 1.0&times; between financing rounds or excluding it from the daily tracked basket).</td>
+              </tr>
+              <tr>
+                <td><strong>Broad Market Benchmark</strong></td>
+                <td>S&amp;P 500 / MSCI ACWI</td>
+                <td>Licensed benchmark feed for public display (or an agreed proxy ETF from a licensed EOD source).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Planned Integration Path</h2>
+        <p>
+          Once the author connects a licensed EOD API provider with public display rights and finalizes the valuation rule for Anthropic (3%),
+          a daily GitHub Actions job will update a static <span class="code-inline">data/performance.json</span> file once per day after market close,
+          enabling the chart on this page with zero server hosting cost.
+        </p>
+      </section>
+
+      <aside class="disclaimer-box" aria-label="Mandatory disclaimer">
+        <div class="disclaimer-title">Mandatory Disclaimer</div>
+        This is not investment advice. The author is not a licensed investment advisor, does not manage client funds, and receives no compensation for this portfolio.
+        Scores and growth potential are model assumptions, not return forecasts. Volatility of such a stock portfolio can exceed 50% per year, and drawdowns can exceed half of invested capital.
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">This is a personal project of the author, not a service of Comptech.</div>
+      <div class="footer-row">
+        <div>Author: Ihor Kravets &middot; Base date: November 21, 2026 &middot; Cookie-free</div>
+        <div class="footer-links">
+          <a href="./">Home</a>
+          <a href="formula.html">Formula</a>
+          <a href="changelog.html">Decision Log</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Результат портфеля — Grow ASI ETF</title>
+  <meta name="description" content="Статус графіка модельної вартості Grow ASI ETF з 21.11.2026 та пояснення, яких джерел біржових даних бракує для законного щоденного оновлення.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="./">
+          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Модельний портфель</span></div>
+          <div class="brand-sub">Відкритий модельний портфель — не зареєстрований біржовий фонд (ETF)</div>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" aria-label="Вибір мови">
+            <span class="active">UA</span>
+            <a href="en/performance.html" lang="en" hreflang="en">EN</a>
+          </div>
+          <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">&#9776;</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <a href="./">Головна</a>
+        <a href="formula.html">Формула</a>
+        <a href="compare.html">Порівняння з ETF</a>
+        <a href="how-to.html">Як повторити</a>
+        <a href="changelog.html">Журнал рішень</a>
+        <a class="active" href="performance.html">Результат</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Результат портфеля</h1>
+      <div class="etf-clarification">Відкритий модельний портфель, а не зареєстрований біржовий фонд. Розділ очікує законне джерело цін.</div>
+
+      <section class="chart-placeholder" aria-label="Статус графіка модельної вартості">
+        <span class="status-pill">Заглушка &middot; Графік тимчасово не активний</span>
+        <h2 style="margin-top: 6px;">Модельна вартість з 21.11.2026 проти індексу широкого ринку</h2>
+        <p style="max-width: 640px; margin: 8px auto 0;">
+          Щоб чесно й законно будувати щоденний графік за цінами закриття (EOD) для всіх 21 позицій,
+          потрібне ліцензоване джерело котирувань із правом публічного відображення для бірж США, Тайваню, Кореї та Японії.
+          Ми свідомо не використовуємо неофіційний парсинг (наприклад, Yahoo Finance), оскільки його умови забороняють публічну редистрибуцію даних.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Чого саме бракує для запуску графіка</h2>
+        <div class="table-wrap" style="margin-top: 12px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Ринок / елемент</th>
+                <th>Позиції у портфелі</th>
+                <th>Що бракує</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Тайвань (TWSE)</strong></td>
+                <td>TSMC, Elite Material, Gold Circuit, AVC, Wistron, Nanya, Wiwynn, Quanta (8 позицій)</td>
+                <td>Серверний збір офіційних відкритих даних TWSE (без CORS для браузера) + щоденна конвертація TWD &rarr; USD.</td>
+              </tr>
+              <tr>
+                <td><strong>Південна Корея (KRX)</strong></td>
+                <td>SK hynix, Samsung (2 позиції)</td>
+                <td>API-ключ корейського порталу відкритих даних (data.go.kr, затримка T+1) або платний фід KRX + конвертація KRW &rarr; USD.</td>
+              </tr>
+              <tr>
+                <td><strong>Японія (TSE / JPX)</strong></td>
+                <td>Kioxia (1 позиція)</td>
+                <td>Безкоштовний тариф J-Quants вимагає персональної реєстрації та не дає ліцензії на публічну редистрибуцію на сайті + конвертація JPY &rarr; USD.</td>
+              </tr>
+              <tr>
+                <td><strong>США / Нідерланди</strong></td>
+                <td>NVIDIA, Alphabet, Broadcom, Micron, ASML, Vertiv, Credo, Meta, AMD (9 позицій)</td>
+                <td>Єдиний законний EOD-провайдер із правом відображення на публічному сайті (наприклад, EODHD або Twelve Data з відповідним тарифом).</td>
+              </tr>
+              <tr>
+                <td><strong>Приватна компанія</strong></td>
+                <td>Anthropic (3%, виняток)</td>
+                <td>Не торгується на біржі; потрібне зафіксоване правило обліку в моделі (наприклад, фіксація 3% як незмінної бази 1,0&times; між раундами або виключення з щоденного індексу).</td>
+              </tr>
+              <tr>
+                <td><strong>Бенчмарк широкого ринку</strong></td>
+                <td>S&amp;P 500 / MSCI ACWI</td>
+                <td>Ліцензований фід для публічного відображення індексу (або погоджений проксі-ETF із законним джерелом EOD-цін).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Як це буде підключено далі</h2>
+        <p>
+          Щойно автор підключить єдиний легальний EOD API-провайдер із правом публічного показу та затвердить правило обліку частки Anthropic (3%),
+          щоденний скрипт GitHub Actions оновлюватиме статичний файл <span class="code-inline">data/performance.json</span> раз на добу після закриття торгів,
+          і графік на цій сторінці запрацює без переходу на платний сервер.
+        </p>
+      </section>
+
+      <aside class="disclaimer-box" aria-label="Обов'язкове застереження">
+        <div class="disclaimer-title">Обов'язкове застереження</div>
+        Це не інвестиційна порада. Автор не є ліцензованим інвестиційним радником, не управляє чужими коштами і не отримує винагороди за цей портфель.
+        Бали й потенціал є припущеннями моделі, а не прогнозом доходності. Волатильність подібного набору акцій може перевищувати 50% на рік, просідання можуть сягати більш ніж половини вкладеного.
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer">Це особистий проєкт автора, а не послуга компанії Comptech.</div>
+      <div class="footer-row">
+        <div>Автор: Ігор Кравець &middot; База відліку: 21.11.2026 &middot; Без cookie та збору персональних даних</div>
+        <div class="footer-links">
+          <a href="./">Головна</a>
+          <a href="formula.html">Формула</a>
+          <a href="changelog.html">Журнал рішень</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/analytics.js"></script>
+</body>
+</html>
