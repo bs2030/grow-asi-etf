@@ -1,124 +1,14 @@
 <!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Формула відбору та правила виходу — Grow ASI ETF</title>
-  <meta name="description" content="Вхідні умови, формула балу, приклад розрахунку NVIDIA та правила виходу акцій із модельного портфеля Grow ASI ETF.">
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<title>Grow ASI ETF</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://bs2030.github.io/grow-asi-etf/">
+<meta http-equiv="refresh" content="0; url=./">
+<script>location.replace("./");</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <div class="header-top">
-        <a class="brand" href="./">
-          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Модельний портфель</span></div>
-          <div class="brand-sub">Відкритий модельний портфель — не зареєстрований біржовий фонд (ETF)</div>
-        </a>
-        <div class="header-actions">
-          <div class="lang-switch" aria-label="Вибір мови">
-            <span class="active">UA</span>
-            <a href="en/formula.html" lang="en" hreflang="en">EN</a>
-          </div>
-          <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">&#9776;</button>
-        </div>
-      </div>
-      <nav class="site-nav" aria-label="Основна навігація">
-        <a href="./">Головна</a>
-        <a class="active" href="formula.html">Формула</a>
-        <a href="compare.html">Порівняння з ETF</a>
-        <a href="how-to.html">Як повторити</a>
-        <a href="changelog.html">Журнал рішень</a>
-        <a href="performance.html">Результат</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <div class="container">
-      <h1>Формула відбору та правила виходу</h1>
-      <div class="etf-clarification">Grow ASI ETF — відкритий модельний портфель, а не зареєстрований біржовий фонд.</div>
-
-      <section class="card">
-        <h2>1. Вхідні умови</h2>
-        <p>Компанія допускається до оцінки за формулою лише тоді, коли одночасно виконуються всі три умови:</p>
-        <ul class="clean-list">
-          <li><strong>Прибутковість:</strong> компанія прибуткова за останній звітний квартал і за останні 12 місяців (TTM).</li>
-          <li><strong>Зростання бізнесу:</strong> виручка і прибуток на акцію (EPS) більші, ніж рік тому.</li>
-          <li><strong>Реальний дохід від ШІ:</strong> компанія реально заробляє на штучному інтелекті (а не лише декларує плани).</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>2. Формула балу</h2>
-        <div class="formula-box">
-          <strong>Бал</strong> = Чистота ШІ (1–10) &times; Потенціал росту за 5 років (у разах) &times; Незамінність (1–10) &divide; 7
-        </div>
-        <ul class="clean-list">
-          <li><strong>Чистота ШІ (1–10):</strong> наскільки суттєвою є частка бізнесу, що прямо залежить від попиту на ШІ.</li>
-          <li><strong>Потенціал росту за 5 років (у разах):</strong> модельне припущення щодо можливого зростання за п'ятирічний горизонт.</li>
-          <li><strong>Незамінність (1–10):</strong> оцінка фундаментальності позиції — технологічний бар'єр, частка ринку, складність заміни постачальника.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>3. Приклад розрахунку: NVIDIA</h2>
-        <p>Показники NVIDIA станом на 21.11.2026:</p>
-        <ul class="clean-list">
-          <li>Чистота ШІ: <strong>10</strong></li>
-          <li>Потенціал росту за 5 років: <strong>4,8&times;</strong></li>
-          <li>Незамінність: <strong>10</strong></li>
-        </ul>
-        <div class="formula-box">
-          NVIDIA: 10 &times; 4,8 &times; 10 &divide; 7 = 68,57 &rarr; <strong>69,0</strong>
-        </div>
-        <p class="muted">У таблиці на 21.11.2026 бал NVIDIA зафіксовано як 69,0, що дає найбільшу частку в портфелі — 10,5%.</p>
-      </section>
-
-      <section class="card">
-        <h2>4. Відбір позицій і розподіл часток</h2>
-        <ul class="clean-list">
-          <li>До портфеля входять <strong>20 акцій із найвищим балом</strong> плюс <strong>1 виняток поза формулою</strong> — <strong>Anthropic</strong> (компанія не торгується на біржі).</li>
-          <li>Частка кожної позиції пропорційна її балу.</li>
-          <li>Мінімальна частка в портфелі — <strong>3%</strong>.</li>
-          <li>Сума всіх часток завжди дорівнює <strong>100%</strong>. Перерахунок виконує автор раз на квартал.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>5. Правила виходу</h2>
-        <p>Акція виключається з портфеля, якщо справдилась <strong>хоча б одна</strong> із трьох умов:</p>
-        <ul class="clean-list">
-          <li>Головний показник бізнесу падає <strong>два квартали поспіль</strong>.</li>
-          <li>Компанія <strong>два квартали поспіль збиткова</strong>.</li>
-          <li>З'явився кандидат поза портфелем із балом, <strong>вищим щонайменше на 30%</strong>.</li>
-        </ul>
-        <p><strong>Важливе правило:</strong> падіння ціни акції на біржі при цілих прибутках причиною продажу не є.</p>
-      </section>
-
-      <aside class="disclaimer-box" aria-label="Обов'язкове застереження">
-        <div class="disclaimer-title">Обов'язкове застереження</div>
-        Це не інвестиційна порада. Автор не є ліцензованим інвестиційним радником, не управляє чужими коштами і не отримує винагороди за цей портфель.
-        Бали й потенціал є припущеннями моделі, а не прогнозом доходності. Волатильність подібного набору акцій може перевищувати 50% на рік, просідання можуть сягати більш ніж половини вкладеного.
-      </aside>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-disclaimer">Це особистий проєкт автора, а не послуга компанії Comptech.</div>
-      <div class="footer-row">
-        <div>Автор: Ігор Кравець &middot; Дані станом на 21.11.2026 &middot; Без cookie та збору персональних даних</div>
-        <div class="footer-links">
-          <a href="./">Головна</a>
-          <a href="data/portfolio.json">JSON складу</a>
-          <a href="changelog.html">Журнал рішень</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/js/app.js"></script>
-  <script src="assets/js/analytics.js"></script>
+<p>Сторінку перенесено. <a href="./">Перейти на головну Grow ASI ETF</a></p>
 </body>
 </html>

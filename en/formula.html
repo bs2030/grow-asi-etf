@@ -1,124 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Selection Formula &amp; Exit Rules — Grow ASI ETF</title>
-  <meta name="description" content="Entry criteria, scoring formula, NVIDIA worked calculation, and exit rules for the Grow ASI ETF open model portfolio.">
-  <link rel="stylesheet" href="../assets/css/style.css">
+<meta charset="utf-8">
+<title>Grow ASI ETF</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://bs2030.github.io/grow-asi-etf/">
+<meta http-equiv="refresh" content="0; url=../">
+<script>location.replace("../");</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <div class="header-top">
-        <a class="brand" href="./">
-          <div class="brand-title">Grow ASI ETF <span class="brand-badge">Model Portfolio</span></div>
-          <div class="brand-sub">Open model portfolio — not a registered exchange-traded fund (ETF)</div>
-        </a>
-        <div class="header-actions">
-          <div class="lang-switch" aria-label="Language selector">
-            <a href="../formula.html" lang="uk" hreflang="uk">UA</a>
-            <span class="active">EN</span>
-          </div>
-          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
-        </div>
-      </div>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="./">Home</a>
-        <a class="active" href="formula.html">Formula</a>
-        <a href="compare.html">ETF Comparison</a>
-        <a href="how-to.html">How to Replicate</a>
-        <a href="changelog.html">Decision Log</a>
-        <a href="performance.html">Performance</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <div class="container">
-      <h1>Selection Formula &amp; Exit Rules</h1>
-      <div class="etf-clarification">Grow ASI ETF is an open model portfolio, not a registered exchange-traded fund (ETF).</div>
-
-      <section class="card">
-        <h2>1. Entry Conditions</h2>
-        <p>A company is eligible for scoring only if all three conditions are met simultaneously:</p>
-        <ul class="clean-list">
-          <li><strong>Profitability:</strong> profitable in the most recent quarter and over the trailing 12 months (TTM).</li>
-          <li><strong>Year-over-year growth:</strong> both revenue and earnings per share (EPS) are higher than a year ago.</li>
-          <li><strong>Real AI revenue:</strong> the company genuinely earns money from AI today (not merely promises or hype).</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>2. Scoring Formula</h2>
-        <div class="formula-box">
-          <strong>Score</strong> = AI Purity (1–10) &times; 5-Year Growth Potential (multiple) &times; Irreplaceability (1–10) &divide; 7
-        </div>
-        <ul class="clean-list">
-          <li><strong>AI Purity (1–10):</strong> how directly the company's business depends on AI demand.</li>
-          <li><strong>5-Year Growth Potential (multiple):</strong> model assumption of potential 5-year upside.</li>
-          <li><strong>Irreplaceability (1–10):</strong> fundamental moat score — technological barrier, market share, and difficulty of replacing the supplier.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>3. Worked Example: NVIDIA</h2>
-        <p>NVIDIA inputs as of November 21, 2026:</p>
-        <ul class="clean-list">
-          <li>AI Purity: <strong>10</strong></li>
-          <li>5-Year Growth Potential: <strong>4.8&times;</strong></li>
-          <li>Irreplaceability: <strong>10</strong></li>
-        </ul>
-        <div class="formula-box">
-          NVIDIA: 10 &times; 4.8 &times; 10 &divide; 7 = 68.57 &rarr; <strong>69.0</strong>
-        </div>
-        <p class="muted">In the November 21, 2026 table, NVIDIA's score is recorded as 69.0, resulting in the largest portfolio weight — 10.5%.</p>
-      </section>
-
-      <section class="card">
-        <h2>4. Selection &amp; Weighting</h2>
-        <ul class="clean-list">
-          <li>The portfolio holds the <strong>top 20 stocks by score</strong> plus <strong>1 exception outside the formula</strong> — <strong>Anthropic</strong> (not publicly traded).</li>
-          <li>Each stock's weight is proportional to its score.</li>
-          <li>Minimum position weight is <strong>3%</strong>.</li>
-          <li>Total weights always sum to <strong>100%</strong>. Recalculation is performed by the author once per quarter.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>5. Exit Rules</h2>
-        <p>A stock is removed from the portfolio if <strong>at least one</strong> of the following occurs:</p>
-        <ul class="clean-list">
-          <li>Its core operating metric declines for <strong>two consecutive quarters</strong>.</li>
-          <li>The company is unprofitable for <strong>two consecutive quarters</strong>.</li>
-          <li>A new candidate outside the portfolio scores at least <strong>30% higher</strong>.</li>
-        </ul>
-        <p><strong>Key principle:</strong> a stock price decline while earnings remain intact is NOT a reason to sell.</p>
-      </section>
-
-      <aside class="disclaimer-box" aria-label="Mandatory disclaimer">
-        <div class="disclaimer-title">Mandatory Disclaimer</div>
-        This is not investment advice. The author is not a licensed investment advisor, does not manage client funds, and receives no compensation for this portfolio.
-        Scores and growth potential are model assumptions, not return forecasts. Volatility of such a stock portfolio can exceed 50% per year, and drawdowns can exceed half of invested capital.
-      </aside>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-disclaimer">This is a personal project of the author, not a service of Comptech.</div>
-      <div class="footer-row">
-        <div>Author: Ihor Kravets &middot; Data as of November 21, 2026 &middot; Cookie-free, no personal data collected</div>
-        <div class="footer-links">
-          <a href="./">Home</a>
-          <a href="../data/portfolio.json">Holdings JSON</a>
-          <a href="changelog.html">Decision Log</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../assets/js/app.js"></script>
-  <script src="../assets/js/analytics.js"></script>
+<p>Сторінку перенесено. <a href="../">Перейти на головну Grow ASI ETF</a></p>
 </body>
 </html>
